@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using MVC06.Models;
+using MVC06.Services;
 namespace MVC06.Controllers
 {
     public class Partial_View_EmployeeController : Controller
@@ -87,6 +88,43 @@ namespace MVC06.Controllers
             };
 
             return View(emp);
+        }
+
+        #endregion
+
+        #region Service Lifetime
+
+        private readonly MessageService _service;
+
+        public EmployeeController(MessageService service)
+        {
+            _service = service;
+        }
+
+        public IActionResult ServiceDemo()
+        {
+            ViewBag.Msg = _service.GetMessage();
+            return View();
+        }
+
+        #endregion
+
+
+        #region Search Employee by Name
+
+        public IActionResult Search(string name)
+        {
+            var employees = new List<Partial_View_Employee>
+            {
+               new Partial_View_Employee { Id = 1, Name = "Ali" },
+               new Partial_View_Employee { Id = 2, Name = "Sara" }
+            };
+
+            var result = employees
+                .Where(e => e.Name.Contains(name ?? "", StringComparison.OrdinalIgnoreCase))
+                .ToList();
+
+            return View(result);
         }
 
         #endregion

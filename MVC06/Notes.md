@@ -48,3 +48,29 @@ Types:
 
 Model Binding:
 - Automatically maps form data to object
+
+
+## Part 06 Index & Details
+
+- Index → list data
+- Details → single item
+
+Routing:
+- Pass id in URL
+
+
+## Part 07 Service Lifetime
+
+Types:
+- Transient → new every time
+- Scoped → per request
+- Singleton → one instance
+
+Used in Dependency Injection
+
+
+## Part 08 Search For Employee By Name
+
+- Uses query string (?name=Ali)
+- Filter data using LINQ
+- Case-insensitive search
