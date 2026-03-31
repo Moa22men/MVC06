@@ -1,4 +1,4 @@
-## Part 01 Partial View
+﻿## Part 01 Partial View
 
 - Helps avoid duplication
 - Used for repeated UI like cards, navbar
@@ -27,3 +27,15 @@ Both:
 - Used between requests
 - Works with redirect
 - Auto clears after read
+
+
+## Part 04 Employee - Department Relationship
+
+- One Department → Many Employees
+- Navigation Property used
+- Foreign Key: DepartmentId
+
+Types:
+- One-to-Many
+- One-to-One
+- Many-to-Many

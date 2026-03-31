@@ -12,6 +12,20 @@ namespace MVC06.Controllers
                 new Partial_View_Employee { Id = 2, Name = "Sara", Department = "HR" }
             };
 
+            var departments = new List<Department>
+            {
+                new Department { Id = 1, Name = "IT" },
+                new Department { Id = 2, Name = "HR" }
+            };
+
+
+            var employees1 = new List<Partial_View_Employee>
+            {
+               new Partial_View_Employee { Id = 1, Name = "Ali", Department = departments1[0] },
+               new Partial_View_Employee { Id = 2, Name = "Sara", Department = departments1[1] }
+            };
+
+
             return View(employees);
         }
 
@@ -43,5 +57,7 @@ namespace MVC06.Controllers
         }
 
         #endregion
+
+       
     }
 }
