@@ -58,6 +58,22 @@ namespace MVC06.Controllers
 
         #endregion
 
-       
+        #region Create Employee Action
+
+        [HttpGet]
+        public IActionResult Create()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Create(Partial_View_Employee emp)
+        {
+            // Normally save to DB
+            return RedirectToAction("Index");
+        }
+
+        #endregion
+
     }
 }

@@ -39,3 +39,12 @@ Types:
 - One-to-Many
 - One-to-One
 - Many-to-Many
+
+
+## Part 05 Refactor CreateEmployee Action
+
+- GET → show form
+- POST → submit data
+
+Model Binding:
+- Automatically maps form data to object
