@@ -75,5 +75,21 @@ namespace MVC06.Controllers
 
         #endregion
 
+        #region Part 06 Refactor Index - Details Employee Action
+
+        public IActionResult Details(int id)
+        {
+            var emp = new Partial_View_Employee
+            {
+                Id = id,
+                Name = "Ali",
+                Department = new Department { Name = "IT" }
+            };
+
+            return View(emp);
+        }
+
+        #endregion
+
     }
 }
