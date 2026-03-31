@@ -1,0 +1,18 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using MVC06.Models;
+namespace MVC06.Controllers
+{
+    public class Partial_View_EmployeeController : Controller
+    {
+        public IActionResult Index()
+        {
+            var employees = new List<Partial_View_Employee>
+            {
+                new Partial_View_Employee { Id = 1, Name = "Ali", Department = "IT" },
+                new Partial_View_Employee { Id = 2, Name = "Sara", Department = "HR" }
+            };
+
+            return View(employees);
+        }
+    }
+}
