@@ -28,5 +28,20 @@ namespace MVC06.Controllers
         }
 
         #endregion
+
+        #region TempData
+
+        public IActionResult SetTempData()
+        {
+            TempData["Message"] = "Saved successfully!";
+            return RedirectToAction("ShowTempData");
+        }
+
+        public IActionResult ShowTempData()
+        {
+            return View();
+        }
+
+        #endregion
     }
 }

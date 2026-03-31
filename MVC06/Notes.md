@@ -20,3 +20,10 @@ ViewData:
 
 Both:
 - Pass data from controller to view
+
+
+## Part 03 TempData
+
+- Used between requests
+- Works with redirect
+- Auto clears after read
