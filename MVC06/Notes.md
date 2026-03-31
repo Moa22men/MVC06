@@ -6,3 +6,17 @@
 Difference:
 - View = full page
 - Partial View = part of page
+
+
+## Part 02 ViewBag vs ViewData
+
+ViewBag:
+- Dynamic
+- Easy to use
+
+ViewData:
+- Dictionary
+- Needs key
+
+Both:
+- Pass data from controller to view

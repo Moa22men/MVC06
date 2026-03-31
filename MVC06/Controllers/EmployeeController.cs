@@ -14,5 +14,19 @@ namespace MVC06.Controllers
 
             return View(employees);
         }
+
+
+
+        #region ViewBag vs ViewData
+
+        public IActionResult ViewBagDemo()
+        {
+            ViewBag.Message = "Hello from ViewBag";
+            ViewData["DataMessage"] = "Hello from ViewData";
+
+            return View();
+        }
+
+        #endregion
     }
 }
